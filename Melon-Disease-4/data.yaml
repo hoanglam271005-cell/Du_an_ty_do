@@ -1,0 +1,15 @@
+names:
+- CMV
+- Downy Mildew
+- Healthy
+- Powdery Mildew
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: melon-disease-q4cpw-9iyeh
+  url: https://universe.roboflow.com/cy-bnh/melon-disease-q4cpw-9iyeh/dataset/4
+  version: 4
+  workspace: cy-bnh
+test: test/images
+train: train/images
+val: valid/images

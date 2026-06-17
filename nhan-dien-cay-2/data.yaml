@@ -1,0 +1,12 @@
+names:
+- benh_heo_ru
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: nhan-dien-cay
+  url: https://universe.roboflow.com/cy-bnh/nhan-dien-cay/dataset/2
+  version: 2
+  workspace: cy-bnh
+test: train/images
+train: train/images
+val: train/images
